@@ -10,5 +10,8 @@
     },
     "devDependencies": {
         "vitepress": "^v2.0.0-alpha.18"
+    },
+    "dependencies": {
+        "vite": "^8.4.6"
     }
 }

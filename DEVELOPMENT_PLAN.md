@@ -22,8 +22,8 @@ transcript. Completed work belongs in the changelog or a dated development log.
 
 ## Current state
 
-- **Released:** Lingarr Next 1.2.5, “Clean Manifests”.
-- **main:** the only long-lived branch, and the Lingarr Next 1.2.5 product
+- **Released:** Lingarr Next 1.2.6, “Dependabot Chores”.
+- **main:** the only long-lived branch, and the Lingarr Next 1.2.6 product
   line. Do not recreate `next`. Do not merge `upstream/main` into `main`.
   Upstream #502 (`5eadc933`) is an old snapshot and is not the branch tip.
   The daily check uses Plex, Radarr, and Sonarr and does not walk every
@@ -63,6 +63,11 @@ transcript. Completed work belongs in the changelog or a dated development log.
   and the published image, checked by pulling
   `ghcr.io/apoapostolov/lingarr-next:1.2.5` on Bedroom and reading `/api/version`
   for `currentVersion` 1.2.5.
+
+  1.2.6 is dependency maintenance only (no migration, no runtime change): client
+  `axios` -> 1.22.0 (Dependabot #632 / PR #34) and `Lingarr.Docs` Vite lock
+  refreshed to patched 8.4.6. Validation: `npm ci` and builds in both
+  `Lingarr.Client` and `Lingarr.Docs`, plus a 1.2.6 tag/release.
 
 ## Next decisions
 

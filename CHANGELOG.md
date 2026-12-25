@@ -5,6 +5,13 @@ All notable changes to Lingarr Next are documented here.
 Lingarr Next uses an independent version line. Its versions are not intended
 to sort before or after versions published by upstream Lingarr.
 
+## [1.2.6] - 2026-12-25 — Dependabot Chores
+
+Dependency maintenance only. No server or client runtime behavior changed.
+
+- `Lingarr.Client`: `axios` bumped to 1.22.0 (Dependabot #632 / PR #34).
+- `Lingarr.Docs`: lock refreshed onto patched Vite 8.4.6 (Dependabot #628 follow-up), keeping the docs build on a patched toolchain.
+
 ## [1.2.5] - 2026-11-24 — Clean Manifests
 
 Every open dependency advisory on this repository is closed, and the documentation site's dependency
